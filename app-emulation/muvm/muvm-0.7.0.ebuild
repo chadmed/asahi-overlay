@@ -172,6 +172,10 @@ RDEPEND="
 	net-misc/socat
 "
 
+PATCHES=(
+	"${FILESDIR}/${P}-x11bridge-Align-GpuRing-blobs-to-host-pagesize.patch"
+)
+
 src_compile() {
 	cargo_src_compile --workspace
 }
